@@ -1,0 +1,19 @@
+{
+    "name": "JavaScript研修",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "dbaeumer.vscord-eslint",
+                "esbenp.prettier-vscord",
+                "christian-kohler.path-intellisense",
+                "formulahendry.code-runner"
+            ]
+        }
+    },
+    "remoteUser": "node",
+    // 以下の設定を追加
+    "forwardPorts": [3002]
+}

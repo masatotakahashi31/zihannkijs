@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>自動販売機</title>
+</head>
+<body>
+    <h1>自販機</h1>
+
+    <style>
+body {
+    width: 320px;
+    margin: 20px auto;
+    background: rgb(115, 222, 255);
+    padding: 20px;
+    color: white;
+    font-family: sans-serif;
+}
+
+h3 {
+    background: black;
+    color: lime;
+    padding: 10px;
+    text-align: right;
+}
+
+div {
+    background: #222;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+div button {
+    background: white;
+    height: 70px;
+}
+</style>
+
+    <input type="number" id="moneyInput" placeholder="金額を入力">
+    <button onclick="insertMoney()">お金を入れる</button>
+    <button onclick="refund()">返金</button>
+    <h3>投入金額：<span id="result2">0円</span></h3>
+
+<div>
+    <button onclick="buyProduct('水')">水💧 (90円)<br> [在庫:<span id="stock-水">0</span>]</button>
+    <button onclick="buyProduct('お茶')">お茶🍵 (150円)<br> [在庫:<span id="stock-お茶">2</span>]</button>
+    <button onclick="buyProduct('コーヒー')">コーヒー☕️ (170円)<br> [在庫:<span id="stock-コーヒー">3</span>]</button>
+    <button onclick="buyProduct('エナジードリンク')">エナジードリンク😡 (230円)<br> [在庫:<span id="stock-エナジードリンク">1</span>]</button>
+    <button onclick="buyProduct('ビール')">ビール🍺 (320円)<br> [在庫:<span id="stock-ビール">3</span>]</button>
+    <button onclick="buyProduct('コーラ')">コーラ☺️ (190円)<br> [在庫:<span id="stock-コーラ">3</span>]</button>
+</div>
+
+    <h3 id="result"></h3>
+
+    <script src="main.js"></script></body>
+</html>
